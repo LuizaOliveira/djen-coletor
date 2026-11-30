@@ -1,1 +1,4 @@
-{ "regions": ["gru1"] }
+{
+  "regions": ["gru1"],
+  "functions": { "api/coletor.ts": { "maxDuration": 60 } }
+}
