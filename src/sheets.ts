@@ -24,8 +24,8 @@ function cliente(): sheets_v4.Sheets {
 
 // ── Nomes dos meses em português (lowercase) ────────────────────────────────
 const MESES_PT = [
-  'janeiro', 'fevereiro', 'março', 'abril', 'maio', 'junho',
-  'julho', 'agosto', 'setembro', 'outubro', 'novembro', 'dezembro',
+  'JANEIRO', 'FEVEREIRO', 'MARÇO', 'ABRIL', 'MAIO', 'JUNHO',
+  'JULHO', 'AGOSTO', 'SETEMBRO', 'OUTUBRO', 'NOVEMBRO', 'DEZEMBRO',
 ]
 
 /** Retorna a data atual no fuso de Brasília no formato AAAA-MM-DD. */
